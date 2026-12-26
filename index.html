@@ -59,6 +59,7 @@ h1 i{font-style:italic}
 
 
 
+
 .facts{margin-top:72px;font-size:19px;line-height:1.42}
 .facts h2{font-size:24px;line-height:1.36;font-weight:400;margin:0 0 20px;padding-left:var(--cap)}
 .facts dl{margin:0;columns:3 330px;column-gap:56px}
@@ -195,7 +196,7 @@ h1{font-size:25px}
     "Russian",
     "English"
    ],
-   "priceRange": "5000 RSD",
+   "priceRange": "5000–9000 RSD",
    "currenciesAccepted": "RSD",
    "founder": {
     "@id": "https://kukuha.rip/#vladislav"
@@ -209,45 +210,67 @@ h1{font-size:25px}
      "English"
     ]
    },
-   "makesOffer": {
-    "@type": "Offer",
-    "price": "5000",
-    "priceCurrency": "RSD",
-    "itemOffered": {
-     "@type": "Service",
-     "name": "Встреча с психологом или сексологом, 50 минут",
-     "serviceType": "Психологическое консультирование и консультация сексолога",
-     "provider": {
-      "@id": "https://kukuha.rip/#vladislav"
-     },
-     "audience": {
-      "@type": "PeopleAudience",
-      "suggestedMinAge": 18
-     },
-     "areaServed": [
-      "Белград",
-      "Онлайн, любая страна"
-     ],
-     "availableChannel": [
-      {
-       "@type": "ServiceChannel",
-       "name": "В кабинете",
-       "serviceLocation": {
-        "@type": "Place",
-        "name": "Дорчол, Белград"
-       }
+   "makesOffer": [
+    {
+     "@type": "Offer",
+     "price": "5000",
+     "priceCurrency": "RSD",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Встреча для одного человека, 50 минут",
+      "serviceType": "Психологическое консультирование и консультация сексолога",
+      "provider": {
+       "@id": "https://kukuha.rip/#vladislav"
       },
-      {
-       "@type": "ServiceChannel",
-       "name": "Онлайн, видеосвязь",
-       "availableLanguage": [
-        "Russian",
-        "English"
-       ]
-      }
-     ]
+      "audience": {
+       "@type": "PeopleAudience",
+       "suggestedMinAge": 18
+      },
+      "areaServed": [
+       "Белград",
+       "Онлайн, любая страна"
+      ],
+      "availableChannel": [
+       {
+        "@type": "ServiceChannel",
+        "name": "В кабинете",
+        "serviceLocation": {
+         "@type": "Place",
+         "name": "Дорчол, Белград"
+        }
+       },
+       {
+        "@type": "ServiceChannel",
+        "name": "Онлайн, видеосвязь",
+        "availableLanguage": [
+         "Russian",
+         "English"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "9000",
+     "priceCurrency": "RSD",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Встреча для пары, 90 минут",
+      "provider": {
+       "@id": "https://kukuha.rip/#vladislav"
+      },
+      "audience": {
+       "@type": "PeopleAudience",
+       "suggestedMinAge": 18
+      },
+      "areaServed": [
+       "Белград",
+       "Онлайн, любая страна"
+      ]
+     }
     }
-   }
+   ]
   },
   {
    "@type": "FAQPage",
@@ -267,7 +290,7 @@ h1{font-size:25px}
      "name": "Сколько длится встреча и сколько стоит?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "50 минут, 5000 сербских динаров. В кабинете и онлайн цена одна."
+      "text": "Одному: 50 минут, 5000 сербских динаров. Паре: 90 минут, 9000 динаров. В кабинете и онлайн цена одна."
      }
     },
     {
@@ -283,7 +306,7 @@ h1{font-size:25px}
      "name": "С кем вы работаете?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Со взрослыми. К психологу приходят по одному, к сексологу можно вдвоём. С детьми не работаю."
+      "text": "Со взрослыми: по одному и с парами. С детьми не работаю."
      }
     },
     {
@@ -357,22 +380,22 @@ h1{font-size:25px}
 </ul>
 <div class="end">
 <b aria-hidden="true">?</b>
-<p>Своей буквы не&nbsp;нашли&nbsp;— приходите с&nbsp;ней. Встреча длится 50&nbsp;минут и&nbsp;стоит 5000&nbsp;динаров. Кабинет в&nbsp;Дорчоле, в&nbsp;Белграде, или&nbsp;видео. Запись в&nbsp;Telegram.</p>
+<p>Своей буквы не&nbsp;нашли&nbsp;— приходите с&nbsp;ней. Встреча длится 50&nbsp;минут и&nbsp;стоит 5000&nbsp;динаров, для&nbsp;пары 90&nbsp;минут и&nbsp;9000. Кабинет в&nbsp;Дорчоле, в&nbsp;Белграде, или&nbsp;видео. Запись в&nbsp;Telegram.</p>
 <a class="go" href="https://t.me/tombergvl">Записаться</a>
 </div>
 <section class="facts" aria-labelledby="facts-h">
 <h2 id="facts-h">Коротко о&nbsp;встречах</h2>
 <dl>
 <div><dt>Где проходят встречи?</dt><dd>В&nbsp;кабинете в&nbsp;Дорчоле, в&nbsp;Белграде, или&nbsp;по&nbsp;видеосвязи. Онлайн принимаю из&nbsp;любой страны.</dd></div>
-<div><dt>Сколько длится встреча и&nbsp;сколько стоит?</dt><dd>50 минут, 5000 сербских динаров. В&nbsp;кабинете и&nbsp;онлайн цена одна.</dd></div>
+<div><dt>Сколько длится встреча и&nbsp;сколько стоит?</dt><dd>Одному: 50 минут, 5000 сербских динаров. Паре: 90 минут, 9000 динаров. В&nbsp;кабинете и&nbsp;онлайн цена одна.</dd></div>
 <div><dt>На&nbsp;каком языке?</dt><dd>На&nbsp;русском или&nbsp;на&nbsp;английском.</dd></div>
-<div><dt>С&nbsp;кем вы работаете?</dt><dd>Со&nbsp;взрослыми. К&nbsp;психологу приходят по&nbsp;одному, к&nbsp;сексологу можно вдвоём. С&nbsp;детьми не&nbsp;работаю.</dd></div>
+<div><dt>С&nbsp;кем вы работаете?</dt><dd>Со&nbsp;взрослыми: по&nbsp;одному и&nbsp;с&nbsp;парами. С&nbsp;детьми не&nbsp;работаю.</dd></div>
 <div><dt>Вы психолог или&nbsp;сексолог?</dt><dd>И&nbsp;то&nbsp;и&nbsp;другое: по&nbsp;диплому я&nbsp;клинический психолог и&nbsp;сексолог.</dd></div>
 <div><dt>В&nbsp;каком подходе вы работаете?</dt><dd>Я&nbsp;рассматриваю каждый подход как инструмент или&nbsp;описательную модель.</dd></div>
 <div><dt>Как записаться?</dt><dd>Напишите мне в&nbsp;Telegram: <a href="https://t.me/tombergvl">@tombergvl</a>.</dd></div>
 </dl>
 <p>Про&nbsp;приём сексолога есть отдельный сайт: <a href="https://seksolog.online/">seksolog.online</a>.</p>
-<p lang="en">Sessions in English are available too: in&nbsp;person in&nbsp;Belgrade (Dorćol) or&nbsp;online from any country. 50&nbsp;minutes, 5000&nbsp;RSD. Write to&nbsp;me on&nbsp;Telegram: <a href="https://t.me/tombergvl">@tombergvl</a>.</p>
+<p lang="en">Sessions in English are available too: in&nbsp;person in&nbsp;Belgrade (Dorćol) or&nbsp;online from any country, for&nbsp;one person or&nbsp;a&nbsp;couple. 50&nbsp;minutes, 5000&nbsp;RSD; couples 90&nbsp;minutes, 9000&nbsp;RSD. Write to&nbsp;me on&nbsp;Telegram: <a href="https://t.me/tombergvl">@tombergvl</a>.</p>
 </section>
 </main>
 </body>
